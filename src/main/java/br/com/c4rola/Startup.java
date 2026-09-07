@@ -8,7 +8,7 @@ public class Startup {
 
 	public static void main(String[] args) {
 
-		SpringApplication.run(Startup.class, args);
+		SpringApplication.run(Startup.class, args); //faz o Spring Boot iniciar o servidor web e carregar o contexto da aplicação.
 	}
 
 }

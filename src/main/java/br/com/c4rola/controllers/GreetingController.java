@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.concurrent.atomic.AtomicLong;
 
-@RestController
+@RestController //indica que essa classe vai devolver dados em JSON
 public class GreetingController {
 
     private static final String template = "Hello, %s!";
@@ -15,8 +15,8 @@ public class GreetingController {
 
 
     //
-    @RequestMapping("/greeting")
-    public Greeting greeting(@RequestParam (value = "name", defaultValue = "World") String name){
+    @RequestMapping("/greeting")//mapeia a URL /greeting
+    public Greeting greeting(@RequestParam (value = "name", defaultValue = "World") String name){  //pega os parametros da query string
         return new Greeting(counter.incrementAndGet(), String.format(template, name));
     }
 }
